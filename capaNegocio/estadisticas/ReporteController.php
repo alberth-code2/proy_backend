@@ -1,0 +1,2 @@
+<?php
+// Controlador para reportes
